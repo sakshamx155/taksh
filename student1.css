@@ -1,0 +1,70 @@
+.txt{
+   font-family: Roboto;
+   color: rgb(255, 255, 255);
+    font-size: 32px;
+    padding-top: 5vh;
+}
+.bg{
+    background-image: url('global-admin-icon-color-outline-vector.jpg');
+}
+.im{
+    height:24vh;
+    width:24vh;
+    border-radius: 12px;
+}
+
+.img{
+    height:20vh;
+ 
+    border-radius: 12px;
+}
+
+
+
+
+.pad{
+    margin:25px;
+}
+
+.color{
+    background-color:  #52606d;
+  
+    
+    background-size: cover;
+    height:100vh;
+    font-size: large;
+    color:aliceblue;
+    font-family:Roboto;
+    font-style: italic;
+}
+
+.cardd{
+   background-color: #323f4b;
+    color:darkslategrey;
+    border-radius: 12px;
+    padding: 25px;
+    margin-left: 15vh;
+    margin-right:15vh;
+    margin-top:10vh;
+    font-weight: bolder;   
+}
+.txtt{
+   font-family: Roboto;
+   color: aliceblue;
+    font-size: 32px;
+    padding-top: 3vh;
+    text-align: center;
+}
+
+
+
+.card{
+   background-color: antiquewhite;
+    color:darkslategrey;
+    border-radius: 12px;
+    padding: 20px;
+    margin-left: 15vh;
+    margin-right:15vh;
+    margin-top:5vh;
+    font-weight: bolder;   
+}

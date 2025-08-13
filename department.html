@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="depart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="">
+    <div class="container">
+       
+        <div class="form-section">
+            <h1 class="form-title">User Information</h1>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <input type="text" id="department" name="department" placeholder="e.g., Computer Science">
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="e.g., 123-456-7890">
+                </div>
+                <div class="form-group">
+                    <label for="userId">Employee/Student ID</label>
+                    <input type="text" id="userId" name="userId" placeholder="e.g., F12345 / S67890">
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button class="btn btn-save">Save</button>
+                <button class="btn btn-reset">Reset</button>
+                <button class="btn btn-cancel">Cancel</button>
+            </div>
+        </div>
+
+        <!-- Filters and Search Section -->
+        <div class="filter-section">
+            <h2 class="filter-title">Filters</h2>
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="role-filter">Role</label>
+                    <select id="role-filter" name="role-filter">
+                        <option value="">All Roles</option>
+                        <option value="faculty">Faculty</option>
+                        <option value="student">Student</option>
+                        <option value="staff">Staff</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="status-filter">Status</label>
+                    <select id="status-filter" name="status-filter">
+                        <option value="">All Statuses</option>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="department-filter">Department</label>
+                    <select id="department-filter" name="department-filter">
+                        <option value="">All Departments</option>
+                        <option value="cs">Computer Science</option>
+                        <option value="ee">Electrical Engineering</option>
+                        <option value="me">Mechanical Engineering</option>
+                    </select>
+                </div>
+                <div class="search-group">
+                    <input type="search" id="search" name="search" placeholder="Search...">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div>
+</body>
+</html>

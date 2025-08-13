@@ -1,0 +1,67 @@
+.head{
+    font-size:32px;
+    color:white;
+    font-family:Roboto;
+    font-style: normal;
+    
+}
+.txt{
+    text-align: center;
+}
+.cardh{
+    background-color: #323f4b;
+    border-radius:12px;
+    width:43vh;
+}
+
+.bg{
+    background-color:  #52606d; 
+    height:100%;
+    background-size: cover;
+}
+.im{
+    height:20vh;
+    width:100%;
+
+}
+.para{
+    color:#9aa5b1;
+    font-family: Roboto;
+    margin:auto;
+    
+}
+
+
+
+  .imm{
+    height:20vh;
+    width:20vh;
+    margin:50px;
+
+}
+
+.bgc{
+    background-size: cover;
+    background-color:  #52606d;
+height:100vh;
+}
+
+
+.btnn{
+    border-radius: 12px;
+    height:8vh;
+    width:19vh;
+    padding: 1vh;
+    border-width:1px;
+   background-color: darkslategray;
+   color:#ffffff;
+   margin:5vh;
+}
+
+.texxt{
+    color:#9aa5b1;
+    font-family: Roboto;
+    margin:auto;
+    font-size:4vh;
+    
+}

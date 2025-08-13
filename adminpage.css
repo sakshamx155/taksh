@@ -1,0 +1,43 @@
+.head{
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    color:rgb(209, 213, 216);
+    font-weight: bold;
+    
+}
+.cardh{
+    background-color: #323f4b;
+ margin:10vh;
+ height: 30vh;
+
+ padding: 2vh;
+ border-radius: 12px;
+}
+
+.bg{
+    background-color:  #52606d; 
+    background-size: cover;
+}
+
+
+.subhead{
+      text-align: center;
+    font-family: Roboto;
+    font-size: 32px;
+    color:rgb(110, 114, 118);
+    margin-top: 2vh;
+}
+
+
+.im-size{
+   height: 10vh;
+    border-radius: 12vh;
+   
+    
+}
+
+
+.txt{
+    text-align: center;
+}

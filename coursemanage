@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Management</title>
+    <link rel="stylesheet" href="coursemanage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Course Management</h1>
+        </header>
+
+
+        <div class="list-section">
+            <h2>Course List</h2>
+            <table class="course-table txtcolor">
+                <thead>
+                    <tr>
+                        <th>Course ID</th>
+                        <th>Code</th>
+                        <th>Title</th>
+                        <th>Credits</th>
+                        <th>Department</th>
+                        <th>Semester</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+            
+                    <tr>
+                        <td>101</td>
+                        <td>CS101</td>
+                        <td>Introduction to Programming</td>
+                        <td>3</td>
+                        <td>Computer Science</td>
+                        <td>odd</td>
+                        <td class="actions">
+                            <button class="btn-action btn-edit">Edit</button>
+                            <button class="btn-action btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <td>205</td>
+                        <td>EE205</td>
+                        <td>Circuit Theory</td>
+                        <td>4</td>
+                        <td>Electrical Engineering</td>
+                        <td>Odd</td>
+                        <td class="actions">
+                             <button class="btn-action btn-edit">Edit</button>
+                            <button class="btn-action btn-delete">Delete</button>
+                        </td>
+                    </tr>
+       
+                    <tr>
+                        <td>310</td>
+                        <td>ME310</td>
+                        <td>Thermodynamics</td>
+                        <td>3</td>
+                        <td>Mechanical Engineering</td>
+                        <td>Even</td>
+                        <td class="actions">
+                             <button class="btn-action btn-edit">Edit</button>
+                            <button class="btn-action btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+     
+        <div class="form-section txtcolor">
+            <h2>Add / Edit Course</h2>
+            <form class="course-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="course-code" style="color:azure" >Code*</label>
+                        <input type="text" id="course-code" name="course-code" required>
+                    </div>
+                    <div class="form-group ">
+                        <label for="course-title " style="color:rgb(200, 200, 200)">Title*</label>
+                        <input type="text" id="course-title" name="course-title" required>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <label for="course-description" style="color:rgb(200, 200, 200)" >Description</label>
+                        <textarea id="course-description" name="course-description" rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="course-credits " style="color:rgb(201, 201, 201)" >Credits*</label>
+                        <input type="number" id="course-credits" name="course-credits" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="course-department" style="color:rgb(201, 201, 201)" >Department*</label>
+                        <select id="course-department" name="course-department" required>
+                            <option value="">Select Department</option>
+                            <option value="cs">Computer Science</option>
+                            <option value="ee">Electrical Engineering</option>
+                            <option value="me">Mechanical Engineering</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="course-semester" style="color:rgb(197, 197, 197)" >Semester*</label>
+                        <select id="course-semester" name="course-semester" required>
+                             <option value="">Select Semester</option>
+                            <option value="fall">Fall</option>
+                            <option value="spring">Spring</option>
+                            <option value="summer">Summer</option>
+                        </select>
+                    </div>
+                     <div class="form-group">
+                        <label for="course-year" style="color:rgb(214, 216, 216)">Year*</label>
+                        <input type="number" id="course-year" name="course-year" placeholder="e.g., 2024" required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Course</button>
+                    <button type="reset" class="btn btn-secondary">Clear</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
